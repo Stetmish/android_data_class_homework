@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DataClassHomework"
+rootProject.name = "KotlinHomework"
 include(":app")
